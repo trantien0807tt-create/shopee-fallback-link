@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Đang mở Shopee...</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+  <p>Đang mở Shopee... nếu không tự chuyển, ấn quay lại để tiếp tục.</p>
+  <script>
+    // Bước 1: Mở app Shopee
+    window.location.href = "https://s.shopee.vn/60JdBKQpKG"; 
+
+    // Bước 2: Khi người dùng thoát Shopee hoặc ấn Back → về Facebook
+    setTimeout(() => {
+      window.location.href = "https://www.facebook.com/share/v/1CsjdG8wdx/";
+    }, 4000); // 4000ms = 4 giây, bạn có thể chỉnh thời gian này
+  </script>
+</body>
+</html>
